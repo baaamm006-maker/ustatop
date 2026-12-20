@@ -15,6 +15,7 @@
 ## Ссылки
 
 - Прототип в Figma: https://www.figma.com/design/CcglrEmSCboI3jiIa6AH7n/UstaTop-SVG
+- Опрос (Google Forms): https://docs.google.com/forms/d/e/1FAIpQLSeWXZ4FJ5dH182PynqGO1pOF-r30tHgMehX-m4K4z9nUzMAdg/viewform
 - Итоговая работа (главы 1–6, часть 7, приложения А–О): `docs/Team_IK_Glavy1-6_v1.pdf`
 
 ## Структура
